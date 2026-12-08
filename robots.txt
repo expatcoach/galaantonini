@@ -1,0 +1,9 @@
+# ===================================================================
+# ROBOTS.TXT — tells Google & other search engines what they may read
+# "Allow: /" = everything is public. Sitemap = list of your pages.
+# ===================================================================
+User-agent: *
+Allow: /
+Disallow: /thank-you.html
+
+Sitemap: https://galaantonini.com/sitemap.xml
