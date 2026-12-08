@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- =================================================================
+     SITEMAP.XML — the list of pages you want Google to find.
+     When you add a new page (e.g. a blog article), copy one <url>
+     block and change the address. Update <lastmod> to today's date.
+     If you switch Italian or Russian OFF in config.js, delete its
+     <url> block below too.
+     ================================================================= -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Home page (English) -->
+  <url>
+    <loc>https://galaantonini.com/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://galaantonini.com/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://galaantonini.com/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://galaantonini.com/?lang=ru"/>
+  </url>
+  <!-- Home page (Italian) -->
+  <url>
+    <loc>https://galaantonini.com/?lang=it</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <!-- Home page (Russian) -->
+  <url>
+    <loc>https://galaantonini.com/?lang=ru</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+  <!-- Privacy policy -->
+  <url>
+    <loc>https://galaantonini.com/privacy.html</loc>
+    <lastmod>2026-12-08</lastmod>
+  </url>
+</urlset>
